@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Go
+backend/tmp/
+backend/bin/
+backend/seed
+backend/server
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Docs
+docs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
